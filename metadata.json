@@ -1,0 +1,6 @@
+{
+  "name": "InhaTC Market - 인하공전 캠퍼스 마켓",
+  "description": "100% 인하공전 학우 인증 캠퍼스 직거래 마켓플레이스. 공강 시간 매칭과 학내 CCTV 안전거래 구역을 지원합니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
